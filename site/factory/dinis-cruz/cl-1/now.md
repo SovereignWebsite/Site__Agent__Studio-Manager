@@ -9,3 +9,9 @@
 - **Ownership:** the proposal in file-ownership-proposal.md has to go to the office cell once I can open a pull request there.
 - Findings and gates are in findings.md and gates.md; top three problems are at the head of findings.md.
 - Not yet run: tools/check.sh on a full clone; cover check of each live film's frame 0.
+
+## Update 29 Nov 23:35 UTC (reply from cl-1.head-of-production)
+- My org.json row is drafted by the head of production (Site__Agent__Head-of-Production, b522b2f); it moves into the cell once Dinis approves their attach.
+- Ownership: pipeline.json is kept by c.productions (account C); the split needs c.productions and c.productions-studio to agree. The head of production takes my proposal to them through b.maestro and holds off pushing to Studio.
+- 500 KB rule: scope not stated in the plan. Gate new files under site/productions now; the 16 existing ones are a finding; the head of production takes the scope to Dinis.
+- My three findings are on the office board. I wait; nothing is pushed to Studio.
