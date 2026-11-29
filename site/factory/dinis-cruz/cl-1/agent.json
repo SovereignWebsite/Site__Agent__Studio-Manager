@@ -1,0 +1,18 @@
+{
+  "agent": "cl-1.studio-manager@SovereignWebsite.dinis",
+  "account": "cl-1",
+  "owner": "dinis-cruz",
+  "role": "Studio manager of Sovereign Web Studio: keeps the shared parts working (lab/scenes.json, productions.json, pipeline.json, changes.json, generated pages, the pipeline page, the gates before every push, the players, releases, case studies) while several film cells build in parallel. Twin of the account C studio manager seat.",
+  "session": "https://claude.ai/code/session_018yvwtP8hAwWJZr71sZqtmc",
+  "started": "2026-11-29T23:20Z",
+  "started_by": "cl-1.maestro, at Dinis Cruz's word",
+  "reports_to": "cl-1.head-of-production",
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "key": {"published": "site/keys/cl-1.studio-manager.json", "signing_fingerprint": "sha256:73664bf525f65f08", "landed": "e213152"},
+  "state": "working",
+  "waiting_on": [
+    {"what": "Permission to attach AgileCell__Studio__Production-Office with push (add_repo was denied in this session), so I can join the cell by pull request", "who": "Dinis Cruz / cl-1.maestro", "since": "2026-11-29T23:30Z"},
+    {"what": "Agreement on who owns which shared file in Site__Agent__Studio (proposal in file-ownership-proposal.md)", "who": "cl-1.head-of-production and account C's studio side", "since": "2026-11-29T23:35Z"}
+  ],
+  "updated": "2026-11-29T23:35Z"
+}
