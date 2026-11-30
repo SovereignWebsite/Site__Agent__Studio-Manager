@@ -15,3 +15,6 @@
 - Ownership: pipeline.json is kept by c.productions (account C); the split needs c.productions and c.productions-studio to agree. The head of production takes my proposal to them through b.maestro and holds off pushing to Studio.
 - 500 KB rule: scope not stated in the plan. Gate new files under site/productions now; the 16 existing ones are a finding; the head of production takes the scope to Dinis.
 - My three findings are on the office board. I wait; nothing is pushed to Studio.
+
+## Update 30 Nov 00:45 UTC: board B9 (player.js against creative direction v0.2)
+Read player.js and player2.js in Studio dev. player2 fixes (a) the caption's current word (ink, bolder, no amber) and (b) the label size (24 px at 720 wide). Not rendered: whether the label still touches the caption box, and amber still used for titles, years and numbers in both players. Answered the head of production; no Studio push.
