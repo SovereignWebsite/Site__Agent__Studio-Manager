@@ -18,3 +18,7 @@
 
 ## Update 30 Nov 00:45 UTC: board B9 (player.js against creative direction v0.2)
 Read player.js and player2.js in Studio dev. player2 fixes (a) the caption's current word (ink, bolder, no amber) and (b) the label size (24 px at 720 wide). Not rendered: whether the label still touches the caption box, and amber still used for titles, years and numbers in both players. Answered the head of production; no Studio push.
+
+## Queue for player2.js (propose through cl-1.head-of-production once the ownership agreement with account C is in place; nothing pushed to Studio)
+1. Label rule for every film (asked by cl-1.creative-director, 30 Nov 00:49 UTC): the whole "Voice made by AI" pill above the 80% line, its top at about 0.755 of the height or higher, whatever the config. Until then each film sets safe_area.label in its own scenes.json (Sovereign creation is doing so).
+2. Possible per-production override if creative direction v0.2 wants amber as the one headline accent: titles, years, numbers and the brand line still use the theme accent in both players. Only if asked.
